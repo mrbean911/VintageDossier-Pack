@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+00-setup/engine/node_modules/
+
+# Generated runtime & setup artifacts
+ENV-REPORT.md
+00-setup/SETUP-OK
+00-setup/engine/public/desk.jpg
+00-setup/engine/public/paper.jpg
+00-setup/engine/public/mapplate.jpg
+00-setup/engine/public/grain*.png
+00-setup/engine/public/sfx/
+
+# Exports & chunked renders
+99-exports/*.mp4
+99-exports/*.jpg
+99-exports/*.mp3
+99-exports/.chunks_*/
+
+# Downloaded basemaps (re-fetched on demand)
+01-assets/maps/*.geojson
+
+# OS / Editor / Office lock files
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+__pycache__/
+*.pyc
+Extraction Master Prompt.docx
