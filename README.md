@@ -1,5 +1,7 @@
 # Vintage Dossier — AI Documentary Video Production Pack
 
+> **Mô tả (Tiếng Việt):** Bộ công cụ, Master Prompt và hệ thống AI Skill hoàn chỉnh để tự động hóa sản xuất video tài liệu YouTube phong cách **Vintage Dossier** (hồ sơ lưu trữ cổ điển, không gian bàn làm việc 2.5D liên tục, bản đồ lịch sử sống động, đồng bộ khung hình theo từng từ giọng đọc bằng Remotion + Python + FFmpeg). Tích hợp **cơ chế AI tự học & tích luỹ kinh nghiệm** (`_ledger.md` + `_experience.md`) giúp AI rút kinh nghiệm sau mỗi video và ngày càng làm tốt hơn.
+
 A complete, code-driven YouTube documentary production system (built on **Remotion + React + TypeScript + Python + FFmpeg**) designed so an AI agent can research, script, synchronize, animate, mix SFX, QA, and render **Vintage Dossier** videos end-to-end — while **learning and accumulating experience** after every video.
 
 > **Style**: Dark archival desk in one continuous 2.5D space. Physical archival photo prints drop onto the desk with red pins, typewriter labels on black redaction tape, hand-drawn red-pen circles, red evidence strings, rubber stamps, historical-border maps with glowing nations and animated war/case icons, and a smooth gliding camera with motion blur.
